@@ -7,12 +7,29 @@
     "test": "hardhat test"
   },
   "devDependencies": {
-    "hardhat": "2.22.1",
-    "ethers": "5.7.2",
     "@nomiclabs/hardhat-ethers": "^2.2.3",
     "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "@openzeppelin/contracts": "^5.0.2",
     "chai": "^4.3.10",
-    "dotenv": "^16.4.5",
-    "@openzeppelin/contracts": "^5.0.2"
-  }
+    "dotenv": "^16.6.1",
+    "ethers": "5.7.2",
+    "hardhat": "^2.22.1"
+  },
+  "description": "A full-stack **Ethereum Token Faucet DApp** deployed on the **Sepolia test network**.  \r Users can claim ERC-20 tokens through a secure faucet with cooldowns and lifetime limits to prevent abuse.",
+  "main": "hardhat.config.js",
+  "directories": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thulasisadhvi/sub4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thulasisadhvi/sub4/issues"
+  },
+  "homepage": "https://github.com/thulasisadhvi/sub4#readme"
 }
